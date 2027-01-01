@@ -1,4 +1,7 @@
 # DevOps Capstone Template
+
+![Build Status](https://github.com/rideron/devops-capstone-project/actions/workflows/ci-build.yaml/badge.svg)
+
 Project name: devops-capstone-project. A Customer Accounts microservice with a REST API for create, read, update, delete, and list customer account operations. Built for the IBM DevOps Capstone Project.
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
